@@ -1,0 +1,35 @@
+# Python environments and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Test, lint, and type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Secrets and local environment files (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Data and generated outputs (keep folder markers)
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Temporary files from interrupted atomic writes
+*.tmp.*
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
